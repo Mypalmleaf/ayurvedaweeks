@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ayurvedaweeks.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/de/fuer-anbieter/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/fuer-anbieter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/for-providers/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/de/ratgeber/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/de/ratgeber/panchakarma-ablauf-und-vorbereitung/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/panchakarma-ablauf-und-vorbereitung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/panchakarma-what-to-expect/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/de/ratgeber/serioeses-ayurveda-resort/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/serioeses-ayurveda-resort/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/how-to-choose-an-ayurveda-retreat/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/de/ratgeber/sri-lanka-kerala-oder-europa/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/sri-lanka-kerala-oder-europa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/sri-lanka-kerala-or-europe/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/en/for-providers/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/fuer-anbieter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/for-providers/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/en/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/en/guides/panchakarma-what-to-expect/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/panchakarma-ablauf-und-vorbereitung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/panchakarma-what-to-expect/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/en/guides/how-to-choose-an-ayurveda-retreat/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/serioeses-ayurveda-resort/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/how-to-choose-an-ayurveda-retreat/"/>
+  </url>
+  <url>
+    <loc>https://ayurvedaweeks.com/en/guides/sri-lanka-kerala-or-europe/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ayurvedaweeks.com/de/ratgeber/sri-lanka-kerala-oder-europa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayurvedaweeks.com/en/guides/sri-lanka-kerala-or-europe/"/>
+  </url>
+</urlset>
